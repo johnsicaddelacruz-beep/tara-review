@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "id": "gened-malayuning-komunikasyon-sa-wikang-filipino",
+      "category": "GenEd",
+      "name": "Malayuning Komunikasyon sa Wikang Filipino"
+    },
+    {
+      "id": "gened-purposive-communication-in-english-majorship",
+      "category": "GenEd",
+      "name": "Purposive Communication in English Majorship"
+    },
+    {
+      "id": "gened-science-and-technology",
+      "category": "GenEd",
+      "name": "Science and Technology"
+    },
+    {
+      "id": "gened-mathematics",
+      "category": "GenEd",
+      "name": "Mathematics"
+    },
+    {
+      "id": "gened-readings-in-philippine-history-and-society",
+      "category": "GenEd",
+      "name": "Readings in Philippine History and Society"
+    },
+    {
+      "id": "gened-the-life-and-works-of-rizal",
+      "category": "GenEd",
+      "name": "The Life and Works of Rizal"
+    },
+    {
+      "id": "gened-ethics",
+      "category": "GenEd",
+      "name": "Ethics"
+    },
+    {
+      "id": "gened-the-contemporary-world",
+      "category": "GenEd",
+      "name": "The Contemporary World"
+    },
+    {
+      "id": "gened-art-appreciation",
+      "category": "GenEd",
+      "name": "Art Appreciation"
+    },
+    {
+      "id": "gened-understanding-the-self",
+      "category": "GenEd",
+      "name": "Understanding the Self"
+    },
+    {
+      "id": "profed-teaching-profession",
+      "category": "ProfEd",
+      "name": "Teaching Profession"
+    },
+    {
+      "id": "profed-the-teacher-and-the-school-curriculum-methods-and-strategies-of-teaching-educational-technology",
+      "category": "ProfEd",
+      "name": "The Teacher and the School Curriculum, Methods and Strategies of Teaching, Educational Technology"
+    },
+    {
+      "id": "profed-the-child-and-adolescent-learners-and-learning-principles",
+      "category": "ProfEd",
+      "name": "The Child and Adolescent Learners and Learning Principles"
+    },
+    {
+      "id": "profed-assessment-of-learning",
+      "category": "ProfEd",
+      "name": "Assessment of Learning"
+    },
+    {
+      "id": "profed-field-study-and-teaching-internship",
+      "category": "ProfEd",
+      "name": "Field Study and Teaching Internship"
+    },
+    {
+      "id": "english-majorship-introduction-to-linguistics",
+      "category": "English Majorship",
+      "name": "Introduction to Linguistics"
+    },
+    {
+      "id": "english-majorship-malayuning-komunikasyon-sa-wikang-filipino",
+      "category": "English Majorship",
+      "name": "Malayuning Komunikasyon sa Wikang Filipino"
+    },
+    {
+      "id": "english-majorship-language-culture-and-society",
+      "category": "English Majorship",
+      "name": "Language, Culture, and Society"
+    },
+    {
+      "id": "english-majorship-structure-of-english-majorship",
+      "category": "English Majorship",
+      "name": "Structure of English Majorship"
+    },
+    {
+      "id": "english-majorship-language-programs-and-policies-in-multilingual-policies",
+      "category": "English Majorship",
+      "name": "Language Programs and Policies in Multilingual Policies"
+    },
+    {
+      "id": "english-majorship-children-and-adolescent-literature",
+      "category": "English Majorship",
+      "name": "Children and Adolescent Literature"
+    },
+    {
+      "id": "english-majorship-mythology-and-folklore",
+      "category": "English Majorship",
+      "name": "Mythology and Folklore"
+    },
+    {
+      "id": "english-majorship-survey-of-literature-of-selected-countries",
+      "category": "English Majorship",
+      "name": "Survey of Literature of Selected Countries"
+    },
+    {
+      "id": "english-majorship-contemporary-popular-and-emergent-literatures",
+      "category": "English Majorship",
+      "name": "Contemporary, Popular and Emergent Literatures"
+    },
+    {
+      "id": "english-majorship-teaching-and-assessment-of-the-macro-skills",
+      "category": "English Majorship",
+      "name": "Teaching and Assessment of the Macro skills"
+    },
+    {
+      "id": "english-majorship-teaching-and-assessment-of-literature",
+      "category": "English Majorship",
+      "name": "Teaching and Assessment of Literature"
+    },
+    {
+      "id": "english-majorship-language-and-literature-learning-materials-development",
+      "category": "English Majorship",
+      "name": "Language and Literature Learning Materials Development"
+    },
+    {
+      "id": "english-majorship-speech-and-theatre-arts",
+      "category": "English Majorship",
+      "name": "Speech and Theatre Arts"
+    },
+    {
+      "id": "english-majorship-language-education-research",
+      "category": "English Majorship",
+      "name": "Language Education Research"
+    },
+    {
+      "id": "english-majorship-literary-criticism",
+      "category": "English Majorship",
+      "name": "Literary Criticism"
+    },
+    {
+      "id": "english-majorship-stylistics-and-discourse-analysis",
+      "category": "English Majorship",
+      "name": "Stylistics and Discourse Analysis"
+    },
+    {
+      "id": "english-majorship-campus-journalism",
+      "category": "English Majorship",
+      "name": "Campus Journalism"
+    },
+    {
+      "id": "english-majorship-technical-writing",
+      "category": "English Majorship",
+      "name": "Technical Writing"
+    },
+    {
+      "id": "english-majorship-technology-in-language-education",
+      "category": "English Majorship",
+      "name": "Technology in Language Education"
+    },
+    {
+      "id": "english-majorship-translation-and-editing-of-text",
+      "category": "English Majorship",
+      "name": "Translation and Editing of Text"
+    },
+    {
+      "id": "english-majorship-english-majorship-for-specific-purposes",
+      "category": "English Majorship",
+      "name": "English Majorship for Specific Purposes"
+    },
+    {
+      "id": "english-majorship-remedial-instruction-and-early-intervention-for-language-learning-difficulties",
+      "category": "English Majorship",
+      "name": "Remedial Instruction and Early Intervention for Language Learning Difficulties"
+    },
+    {
+      "id": "english-majorship-creative-writing",
+      "category": "English Majorship",
+      "name": "Creative Writing"
+    }
+  ]
+}
